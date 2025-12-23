@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>For Katy — Christmas Coupons</title>
+    <meta name="description" content="A one-time-use coupon book for Katy." />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="bg-glow"></div>
+
+    <div class="page">
+        <header class="header">
+            <div class="kicker">For Katy</div>
+            <h1 class="title">Christmas Coupons</h1>
+            <p class="subtitle">
+                Tap a coupon to redeem it. Each one can only be used once on this device.
+            </p>
+        </header>
+
+        <main>
+            <section class="toolbar">
+                <div class="hint">
+                    <span class="dot"></span>
+                    <span>Available</span>
+                </div>
+                <button id="resetBtn" class="btn ghost" type="button" aria-label="Reset all coupons">
+                    Reset (dev)
+                </button>
+            </section>
+
+            <section id="grid" class="grid" aria-label="Coupons"></section>
+        </main>
+
+        <footer class="footer">
+            <div class="line"></div>
+            <div class="foot">
+                Made with love ❤️
+            </div>
+        </footer>
+    </div>
+
+    <div id="modalOverlay" class="modal-overlay hidden" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <div class="modal-title" id="modalTitle"></div>
+            <div class="modal-sub" id="modalSub">
+                This coupon will be marked as redeemed and can’t be used again.
+            </div>
+            <div class="modal-actions">
+                <button id="modalCancel" class="btn ghost" type="button">Cancel</button>
+                <button id="modalConfirm" class="btn primary" type="button">Yes, redeem</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
